@@ -24,6 +24,12 @@ and the enforced formatting (spring-javaformat + spotless) are documented in
 The sandbox is provisioned by the opencode-sandbox-kit and runs as a Docker container. It mounts this
 repo, starts the agent, and connects the IntelliJ MCP server.
 
+Allow the kit sources (GitHub / Codeberg, without cloning):
+
+```powershell
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
+```
+
 Start a new sandbox:
 
 ```powershell
