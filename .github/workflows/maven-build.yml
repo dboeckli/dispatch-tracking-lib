@@ -14,7 +14,7 @@ on:
   pull_request:
     branches: [ "main", "master" ]
   schedule:
-    - cron: '17 6 * * *' # daily at 6:17 (staggered, outside the crowded 02:00/20:00 UTC slots)
+    - cron: '17 14 2-31/2 * *' # every 2 days at 14:17 UTC (even days, staggered)
 jobs:
 
   setup:
